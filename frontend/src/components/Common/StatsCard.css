@@ -1,0 +1,18 @@
+.stat-card {
+    position: relative;
+    overflow: hidden;
+}
+
+.stat-content {
+    position: relative;
+    z-index: 1;
+}
+
+.stat-icon {
+    position: absolute;
+    right: var(--spacing-lg);
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 48px;
+    opacity: 0.2;
+}

@@ -1,0 +1,55 @@
+.billing-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: var(--spacing-xl) var(--spacing-lg);
+}
+
+.billing-header {
+    margin-bottom: var(--spacing-xl);
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.items-table {
+    overflow-x: auto;
+}
+
+.billing-summary {
+    margin-top: var(--spacing-lg);
+}
+
+.summary-details {
+    margin: var(--spacing-lg) 0;
+    padding: var(--spacing-lg);
+    background: var(--gray-50);
+    border-radius: var(--border-radius);
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    padding: var(--spacing-sm) 0;
+    font-size: var(--font-size-base);
+}
+
+.summary-row.total {
+    border-top: 2px solid var(--border-color);
+    margin-top: var(--spacing-md);
+    padding-top: var(--spacing-md);
+    font-size: var(--font-size-lg);
+    color: var(--primary);
+}
+
+@media (max-width: 768px) {
+    .items-table {
+        font-size: var(--font-size-sm);
+    }
+
+    .items-table .form-control {
+        font-size: var(--font-size-sm);
+    }
+}
